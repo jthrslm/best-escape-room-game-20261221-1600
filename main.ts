@@ -1,3 +1,6 @@
+// The Clockmaker's Vault entry point: copies game/ and screenshots/ to the output
+// directory and writes dossier.json. The game itself is one offline HTML file with
+// three locks (keypad drawer, dial safe, brass-key door) and plain-sight clues.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
